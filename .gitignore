@@ -1,0 +1,19 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+# large media (link only, never commit)
+*.mp3
+*.wav
+*.mp4
+*.mov
+*.wav
+# os / tooling
+.DS_Store
+node_modules/
+__pycache__/
+*.pyc
+dist/
+build/
